@@ -1,0 +1,41 @@
+{
+  "bots": [
+    {
+      "name": "hr",
+      "DIFY_API_BASE": "https://api.dify.ai/v1",
+      "DIFY_API_KEY": "app-hr-xxxxxxxxxxxxxxxx",
+      "DIFY_APP_TYPE": "chatbot",
+      "DIFY_CONVERSATION_MAX_MESSAGES": 5,
+      "EXPIRES_IN_SECONDS": 3600,
+      "WECOM_BOT_ID": "aib-hr-xxxxxxxxxxxxxxxx",
+      "WECOM_SECRET": "hr-bot-secret",
+      "WECOM_CORP_ID": "",
+      "WECOM_CORP_SECRET": "",
+      "SINGLE_CHAT_PREFIX": [""],
+      "SINGLE_CHAT_REPLY_PREFIX": "",
+      "GROUP_CHAT_PREFIX": ["@bot"],
+      "GROUP_NAME_WHITE_LIST": ["ALL_GROUP"],
+      "MAX_CONCURRENT_TURNS": 20,
+      "SESSION_QUEUE_SIZE": 3,
+      "IMAGE_STORAGE_DIR": "data/images/hr"
+    },
+    {
+      "name": "finance",
+      "DIFY_API_BASE": "https://api.dify.ai/v1",
+      "DIFY_API_KEY": "app-finance-xxxxxxxxxxxxxxxx",
+      "DIFY_APP_TYPE": "chatbot",
+      "DIFY_CONVERSATION_MAX_MESSAGES": 5,
+      "EXPIRES_IN_SECONDS": 3600,
+      "WECOM_BOT_ID": "aib-finance-xxxxxxxxxxxxxxxx",
+      "WECOM_SECRET": "finance-bot-secret",
+      "WECOM_CORP_ID": "",
+      "WECOM_CORP_SECRET": "",
+      "SINGLE_CHAT_PREFIX": [""],
+      "SINGLE_CHAT_REPLY_PREFIX": "",
+      "GROUP_CHAT_PREFIX": ["@bot"],
+      "GROUP_NAME_WHITE_LIST": ["ALL_GROUP"],
+      "MAX_CONCURRENT_TURNS": 20,
+      "SESSION_QUEUE_SIZE": 3
+    }
+  ]
+}
